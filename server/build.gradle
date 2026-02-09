@@ -1,0 +1,11 @@
+plugins {
+	id 'org.springframework.boot' version '4.0.2'
+}
+
+dependencies {
+	implementation project(':gateway')
+	implementation project(':history')
+	implementation project(':matching')
+	implementation project(':persistence-memory')
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+}

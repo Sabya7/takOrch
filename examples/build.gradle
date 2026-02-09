@@ -1,0 +1,5 @@
+dependencies {
+	implementation project(':worker-sdk')
+	implementation project(':client-sdk')
+	implementation 'org.springframework.boot:spring-boot-starter'
+}

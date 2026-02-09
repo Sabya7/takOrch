@@ -1,0 +1,7 @@
+dependencies {
+	implementation project(':api')
+	implementation project(':common')
+	implementation project(':history')
+	implementation project(':matching')
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+}

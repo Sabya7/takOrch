@@ -1,0 +1,23 @@
+rootProject.name = 'taskOrch'
+
+// Shared kernel
+include 'api'
+include 'common'
+include 'persistence-api'
+include 'persistence-memory'
+include 'persistence-postgres'
+
+// Bounded contexts (domains)
+include 'gateway'
+include 'history'
+include 'matching'
+include 'visibility'
+include 'timer'
+include 'worker-sdk'
+include 'client-sdk'
+
+// Composed server app (modular monolith)
+include 'server'
+
+// Optional: sample workflow + worker
+include 'examples'
